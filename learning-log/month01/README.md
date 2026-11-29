@@ -1,1 +1,4 @@
-Day 1 - testing the github 
+# Month1
+
+- Python
+- Classical Machine Learning
