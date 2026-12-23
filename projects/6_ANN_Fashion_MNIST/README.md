@@ -1,6 +1,17 @@
-# Month02  Day09
+# FASHION MNIST: ANN
 
-- bayesian search:Instead of randomly trying configurations, learn from previous results and make better choices about the next experiment. <br>
+-Pytorch is used <br>
+-Optuna is used for hyperparameter tuning <br>
+-Concept of ANN used.
+```
+Accuracy: 0.894
 
-- optuna x MLFlow: <br>
--choose one with higher dense value.. in MLFlow
+{'num_hidden_layer': 3,
+ 'neurons_per_layer': 146,
+ 'epochs': 40,
+ 'learning_rate': 0.00019533908890724896,
+ 'dropout_rate': 0.2,
+ 'batch_size': 500,
+ 'optimizer_name': 'Adam',
+ 'weight_decay': 4.668322554673112e-05}
+```
